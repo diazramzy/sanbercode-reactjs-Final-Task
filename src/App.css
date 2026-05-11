@@ -1,0 +1,12 @@
+@media (min-width: 768px) {
+  .UserProvider {
+    width: 750px;
+  }
+}
+
+/* gaya untuk layar kecil */
+@media (max-width: 767px) {
+  .UserProvider {
+    width: 100%;
+  }
+}

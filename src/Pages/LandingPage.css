@@ -1,0 +1,62 @@
+.site-layout-content.landing-page {
+    position: relative;
+    text-align: center;
+  }
+  
+  .imgLanding {
+    width: 100%;
+    height: auto;
+  }
+  
+  .textLanding {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  }
+  
+  .textLanding p {
+    margin: 0;
+  }
+  
+  .textLanding p:first-child {
+    font-size: 40px;
+  }
+  
+  .textLanding p:last-child {
+    font-size: 80px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-outline: 3px solid black; 
+  }
+  
+  .btn-center {
+    margin-top: 5%;
+    color: white;
+    background-color: black;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-center:hover {
+    background-color: #333;
+  }
+  
+  @media (min-width: 768px) {
+    .UserProvider {
+      width: 750px;
+    }
+  }
+  
+  /* gaya untuk layar kecil */
+  @media (max-width: 767px) {
+    .UserProvider {
+      width: 100%;
+    }
+  }
